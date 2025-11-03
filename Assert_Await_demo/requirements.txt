@@ -1,0 +1,22 @@
+# Python Assert & Await 教學專案依賴
+
+# 核心依賴 (Python 標準庫，無需安裝)
+# - asyncio
+# - time
+# - typing
+# - dataclasses
+# - uuid
+# - json
+# - random
+
+# 可選依賴 (用於進階範例)
+aiohttp>=3.8.0  # 非同步 HTTP 客戶端/伺服器
+aiofiles>=0.8.0  # 非同步檔案操作
+
+# 開發依賴
+pytest>=7.0.0  # 測試框架
+pytest-asyncio>=0.20.0  # 非同步測試支援
+
+# 文檔依賴  
+markdown>=3.4.0  # Markdown 處理 
+
